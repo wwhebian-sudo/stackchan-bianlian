@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# stackchan-bianlian
+
+Sichuan Opera face-changing (*Bian Lian*) interactive firmware for **StackChan (ESP32-S3)**.
+
+- **Hardware / Platform**: StackChan (ESP32-S3)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # StackChan 川剧变脸 v1.0.0
 
 给 M5Stack StackChan（CoreS3 / ESP32-S3）写的川剧变脸固件：16 张程序化绘制脸谱、闪白/金扇横扫/抖屏变脸过渡、甩头亮相、12 颗 RGB 随脸谱变色、屏幕/机身触摸/滑动/A 键交互、电子锣鼓音效，约 25fps。
